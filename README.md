@@ -13,19 +13,19 @@
   <img src="https://img.shields.io/github/stars/JS-Encoder/JS-Encoder?label=stars&logo=Github&style=flat-square&color=%23254EDB" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://www.jsencoder.cn/code">👉 Get Started 👈</a>
-</p>
+</p> -->
 
 <p align="center">
-  <a href="https://docs.jsencoder.cn/">说明文档</a> |
+  <!-- <a href="https://docs.jsencoder.cn/">说明文档</a> | -->
   <a href="https://github.com/JS-Encoder/JS-Encoder">Github</a> |
   <a href="https://github.com/Longgererer/JS-Encoder/blob/master/LICENSE">License</a>
 </p>
 
 <p align="center">
   <span>旧版（V3） <a href="https://github.com/JS-Encoder/JS-Encoder/tree/v3.5.1">代码</a></span>
-  <span>及 <a href="http://jsencoder.lliiooiill.cn/">链接</a></span>
+  <!-- <span>及 <a href="http://jsencoder.lliiooiill.cn/">链接</a></span> -->
 </p>
 
 <img width="1280" alt="Screenshot 2024-05-17 150903" src="https://github.com/Longgererer/JS-Encoder-next/assets/40834209/61576c39-6b00-48cd-bb07-cc2f6d18b279">
@@ -41,9 +41,9 @@
 - 内置 Console 随时调试，在大多数时间告别 F12。
 - 丰富的编码设置、插件，提供更舒适的编码体验。
 
-## 未来
+<!-- ## 未来 -->
 
-所有未来计划的功能性改动都记录在此：[TO DO LIST](https://docs.jsencoder.cn/docs/to-do-list)
+<!-- 所有未来计划的功能性改动都记录在此：[TO DO LIST](https://docs.jsencoder.cn/docs/to-do-list) -->
 
 ## 本地运行
 
